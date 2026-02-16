@@ -1,0 +1,126 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+  <title>Home</title>
+  <meta name="description" content="website description" />
+  <meta name="keywords" content="website keywords, website keywords" />
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+
+  <!-- JS -->
+  <script type="text/javascript" src="js/modernizr-1.5.min.js"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/BM.png" />
+</head>
+
+
+<body>
+  <div id="main">
+    <header>
+      <div id="logo">
+        <div id="logo_text">
+         <a href="index.html">
+             <img 
+                 style="float:left; vertical-align: middle; margin: 0 10px 0 0;"
+                 src="images/BM2.png" 
+                 width="125"
+                 height="125"
+                 alt="home"
+                 />
+                </a>
+             <h1 style="margin: 15px 0 0 0;">
+            <span class="logo_colour"></span></h1>
+
+          <h2 style="text-align-last: center;"><B>MY PAGE</B></h2>
+        </div>
+      </div>
+      <nav>
+        <div id="menu_container">
+          <ul class="sf-menu" id="nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="story.html">Story</a></li>
+              <li><a href="#" onclick="openTodo()">To-Do List</a></li>
+
+
+          </ul>
+        </div>
+
+<!-- To-Do Modal -->
+<div id="todoModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeTodo()">&times;</span>
+
+        <h2>My To-Do List</h2>
+
+        <form id="todoForm">
+
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button type="submit">Add</button>
+
+        <ul id="taskList"></ul>
+            </form>
+    </div>
+</div>
+
+
+
+      </nav>
+    </header>
+    <div id="site_content">
+      <div id="sidebar_container">
+        <div class="sidebar">
+          <img class="imagesidebar" src="images/ID.jpg"/>
+          <h3>ID: 2019xxxx</h3>
+          <h4> Name: Brendan Magea</h4>
+          <h5>School: SNPS</h5>
+          <h6>Major: MSCS</h6>
+
+        </div>
+        <div class="sidebar">
+          <h3>Socials</h3>
+          <ul>
+            <li><a href="https://www.instagram.com">Instagram</a></li>
+            <li><a href="https://www.whatsapp.com">Whatsapp</a></li>
+            <li><a href="https://www.tiktok.com">Tiktok</a></li>
+            <li><a href="https://www.youtube.com">Youtube</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="content">
+      <h1>Hello,</h1>
+        <p>Welcome to my page. Hope you enjoy the content.</p>
+
+        <p>My page consists of only two separate pages. The first page is the homepage which contains the welcome message, to-do list and the overview of the entire web page. The second page contains the story which is divided into sub-units.</p>
+
+        <p> The second page has an additional drop-down manu containing the internal links to each sub-unit. Clicking on a sub-unit tab will redirect you to the intended section of your choice. There is also a reverse link for each sub-unit to return to the top of the page. If you only want to read one particular part of the story then be sure to make use of the drop-down menu which is only available for the story page. </p>
+
+        <p>This webpage is basically a short autobiography (bio). Reading through all the sub-units will tell you how my life is working out at the moment. In the story page you will first read about some information regarding my personal life. The second part gives an insight to my family background and upbringing. The third section talks about my education journey. Finally, the last part of the story is about choosing the career that is best suited for me.</p>
+
+        <p>On the left hand side of either of the two pages is where the student information is placed. The upper sidebar contains my ID photo, ID number and name for assessment purposes. That's not all, in the lower sidebar is where social media platform links are located. Try out the socials provided if you need to reach-out.</p>
+        
+      </div>
+    </div>
+    <footer>
+      <p><span class="copyright">©</span> Copyright 2022 Brendan Magea |
+          <a href="https://www.upng.ac.pg/">UPNG</a>
+          </p>
+    </footer>
+ 
+  <script type="text/javascript" src="js/jquery.js"></script>
+  <script type="text/javascript" src="js/jquery.easing-sooper.js"></script>
+  <script type="text/javascript" src="js/jquery.sooperfish.js"></script>
+  <script type="text/javascript">
+
+    $(document).ready(function() {
+      $('ul.sf-menu').sooperfish();
+    });
+
+
+
+  </script>
+    <script src="jquery.js"></script>
+</body>
+</html>
